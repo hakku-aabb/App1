@@ -1,0 +1,4 @@
+-keep class com.jarvis.macroapp.data.** { *; }
+-keep class com.google.gson.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

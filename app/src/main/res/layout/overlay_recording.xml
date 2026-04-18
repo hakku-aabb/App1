@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 터치 캡처 영역 (반투명 붉은 오버레이) -->
+    <View
+        android:id="@+id/touchCaptureArea"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#33FF0000" />
+
+    <!-- 상단 컨트롤 패널 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="#DD1565C0"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvMacroName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="매크로 기록 중"
+                android:textColor="@android:color/white"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvActionCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0개 기록됨"
+                android:textColor="#CCFFFFFF"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnStopRecording"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#F44336"
+            android:text="기록 완료"
+            android:textColor="@android:color/white"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- 안내 문구 (화면 중앙) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="#AA000000"
+        android:padding="16dp"
+        android:text="이 화면을 터치하면 동작이 기록됩니다\n탭 · 롱프레스 · 스와이프 모두 지원"
+        android:gravity="center"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+</FrameLayout>
